@@ -1,0 +1,49 @@
+# Prerequisites & Dependencies
+*.d
+*.dependency
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic & Static Libraries
+*.so
+*.dylib
+*.dll
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables & Runtimes
+*.exe
+*.out
+*.app
+
+# Build Artifacts
+build/
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.tlog
+*.dir/
+
+# Database Storage Instance Data
+*.db
+luminadb_data.db
+
+# IDEs, Editors, & Environment Configurations
+.vscode/
+.idea/
+*.suo
+*.sln
+*.user
+.env
